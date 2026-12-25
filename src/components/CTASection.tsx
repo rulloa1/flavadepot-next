@@ -8,11 +8,10 @@ export function CTASection() {
 
       <div className="container mx-auto px-4 text-center max-w-4xl">
         <h2 className="text-3xl sm:text-4xl hover:text-white font-bold tracking-tight text-white mb-6">
-          Preparing a Better Storefront Experience
+          Questions? Get in Touch
         </h2>
         <p className="text-lg text-stone-300 mb-10">
-          {siteConfig.businessName} is currently an early concept site. Verified customer-contact
-          options will be added before public launch.
+          Call or email {siteConfig.businessName} and we&apos;ll get back to you.
         </p>
 
         <div className="flex flex-col sm:flex-row gap-4 justify-center">
@@ -20,7 +19,7 @@ export function CTASection() {
             href="/contact"
             className="inline-flex h-12 items-center justify-center rounded-md px-8 text-base font-medium text-stone-950 transition-colors hover:opacity-90 bg-[var(--primary-color)]"
           >
-            View launch checklist
+            Contact us
           </Link>
         </div>
       </div>
