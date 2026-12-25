@@ -6,6 +6,7 @@ import { AboutSection } from "@/components/AboutSection";
 import { ReviewsSection } from "@/components/ReviewsSection";
 import { GoogleMapEmbed } from "@/components/GoogleMapEmbed";
 import { CTASection } from "@/components/CTASection";
+import { siteConfig } from "@/config/site";
 
 export const revalidate = 3600; // HTML gets re-generated in background every hour if requested.
 
@@ -19,15 +20,16 @@ export default function Home() {
         <AboutSection />
         <ReviewsSection />
 
-        {/* Simple map section on homepage */}
-        <section className="w-full py-12 bg-stone-950">
-          <div className="container mx-auto px-4">
-            <h2 className="text-3xl font-bold tracking-tight text-white mb-8 text-center">
-              Find Us
-            </h2>
-            <GoogleMapEmbed />
-          </div>
-        </section>
+        {siteConfig.googleMapsEmbed && (
+          <section className="w-full py-12 bg-stone-950">
+            <div className="container mx-auto px-4">
+              <h2 className="text-3xl font-bold tracking-tight text-white mb-8 text-center">
+                Find Us
+              </h2>
+              <GoogleMapEmbed />
+            </div>
+          </section>
+        )}
 
         <CTASection />
       </main>

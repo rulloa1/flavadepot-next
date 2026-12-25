@@ -1,4 +1,5 @@
 import Link from 'next/link'
+import { ContactDetails } from '@/components/ContactDetails'
 import { siteConfig } from '@/config/site'
 
 export function Footer() {
@@ -42,23 +43,20 @@ export function Footer() {
             </li>
             <li>
               <Link href="/contact" className="hover:text-white transition-colors">
-                Contact setup
+                Contact
               </Link>
             </li>
           </ul>
         </div>
 
         <div>
-          <h3 className="text-lg font-semibold text-white mb-4">Launch status</h3>
-          <p className="max-w-xs leading-6">
-            Business contact details, location, hours, and official social profiles are awaiting
-            verification before public launch.
-          </p>
+          <h3 className="text-lg font-semibold text-white mb-4">Contact</h3>
+          <ContactDetails />
         </div>
       </div>
 
       <div className="container mx-auto px-4 mt-12 pt-8 border-t border-stone-800 text-sm flex flex-col items-center">
-        <p>&copy; {new Date().getFullYear()} {siteConfig.businessName}. Prototype site.</p>
+        <p>&copy; {new Date().getFullYear()} {siteConfig.businessName}.</p>
       </div>
     </footer>
   )

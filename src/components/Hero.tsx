@@ -20,7 +20,7 @@ export function Hero() {
                         href="/contact"
                         className="inline-flex h-12 items-center justify-center rounded-md px-8 text-base font-medium text-stone-950 transition-colors hover:opacity-90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-stone-300 disabled:pointer-events-none disabled:opacity-50 bg-[var(--primary-color)]"
                     >
-                        Visit Us Today
+                        Contact Us
                     </Link>
                     <Link
                         href="/#services"

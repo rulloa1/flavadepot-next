@@ -20,7 +20,7 @@ export function Header() {
             About
           </Link>
           <Link href="/contact" className="text-sm font-medium text-stone-300 hover:text-white transition-colors">
-            Contact setup
+            Contact
           </Link>
         </nav>
 
@@ -29,7 +29,7 @@ export function Header() {
             href="/contact"
             className="hidden sm:inline-flex h-9 items-center justify-center rounded-md px-4 py-2 text-sm font-medium text-stone-950 transition-colors hover:opacity-90 focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-stone-300 bg-[var(--primary-color)]"
           >
-            Launch checklist
+            Contact us
           </Link>
         </div>
       </div>

@@ -5,12 +5,12 @@ export const siteConfig = {
 
   // Business information
   businessName: 'Flava Depot',
-  phone: '',
+  phone: '(281) 323-0450',
   address: '',
-  city: '',
-  state: '',
+  city: 'Houston',
+  state: 'TX',
   zip: '',
-  email: '',
+  email: 'rory@theroyeffect.com',
 
   // Hours of operation
   hours: {

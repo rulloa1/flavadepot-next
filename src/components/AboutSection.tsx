@@ -12,12 +12,8 @@ export function AboutSection() {
           <div className="space-y-4 text-stone-300 text-lg">
             <p>
               This is an early storefront design concept for {siteConfig.businessName}. Its business
-              story, verified service area, inventory policies, and customer-support details are
-              still being prepared for launch.
-            </p>
-            <p>
-              Public contact details and a live inquiry flow will be added only after they are
-              verified and connected to the business operations team.
+              story, verified service area, and inventory policies are still being
+              prepared for launch.
             </p>
           </div>
           <div className="mt-8">
@@ -25,7 +21,7 @@ export function AboutSection() {
               href="/contact"
               className="inline-flex h-12 items-center justify-center rounded-md px-8 text-base font-medium text-stone-950 transition-colors hover:opacity-90 bg-[var(--primary-color)]"
             >
-              View launch checklist
+              Contact us
             </Link>
           </div>
         </div>
