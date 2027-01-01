@@ -13,19 +13,18 @@ export default function ContactPage() {
   return (
     <>
       <Header />
-      <main className="flex-1 w-full bg-stone-950">
-        <div className="container mx-auto px-4 py-24">
-          <div className="max-w-3xl mx-auto text-center mb-16">
-            <h1 className="text-4xl font-extrabold tracking-tight text-white sm:text-5xl mb-6">
+      <main className="w-full flex-1">
+        <div className="shell grid gap-12 py-20 sm:py-32 md:grid-cols-2">
+          <div>
+            <h1 className="text-4xl font-bold tracking-tight text-bone sm:text-6xl">
               Contact {siteConfig.businessName}
             </h1>
-            <p className="text-lg text-stone-300">Call or email and we&apos;ll get back to you.</p>
+            <p className="mt-5 text-lg text-ash">Call or email and we&apos;ll get back to you.</p>
           </div>
 
-          <section className="max-w-3xl mx-auto bg-stone-900 border border-stone-800 p-8 rounded-2xl text-lg text-stone-300">
-            <h2 className="text-2xl font-semibold text-white mb-6">Get in touch</h2>
+          <div className="border-t border-gold/25 pt-8 text-xl text-gold-light sm:text-2xl md:border-l md:border-t-0 md:pl-12 md:pt-2">
             <ContactDetails />
-          </section>
+          </div>
         </div>
       </main>
       <Footer />

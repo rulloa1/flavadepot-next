@@ -25,7 +25,7 @@ export const siteConfig = {
 
   // Branding and aesthetics
   logo: '',
-  primaryColor: '#0ea5e9',
+  primaryColor: '#c5a059',
 
   // Hero section
   heroHeadline: 'Your Premium Smoke Shop Destination',
