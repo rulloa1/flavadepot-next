@@ -11,12 +11,12 @@ const links = [
 export function Header() {
   return (
     <header className="sticky top-0 z-50 w-full border-b border-gold/20 bg-night/85 backdrop-blur-md">
-      <div className="shell flex h-18 items-center justify-between gap-4">
-        <Link href="/" aria-label={`${siteConfig.businessName} home`} className="text-xl sm:text-2xl">
+      <div className="shell flex h-18 items-center justify-between gap-2">
+        <Link href="/" aria-label={`${siteConfig.businessName} home`} className="text-base min-[360px]:text-xl sm:text-2xl">
           <Wordmark />
         </Link>
 
-        <nav aria-label="Main" className="flex items-center gap-4 sm:gap-9">
+        <nav aria-label="Main" className="flex items-center gap-2 min-[360px]:gap-4 sm:gap-9">
           {links.map(({ href, label }) => (
             <Link
               key={href}

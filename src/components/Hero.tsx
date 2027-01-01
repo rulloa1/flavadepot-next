@@ -11,7 +11,7 @@ export function Hero() {
 
       <div className="shell relative py-16 text-center">
         <h1>
-          <span className="block text-[clamp(3rem,14.5vw,11rem)]">
+          <span className="block text-[clamp(2.5rem,14.5vw,11rem)]">
             <Wordmark />
           </span>
           <span className="mt-6 block text-balance text-2xl font-medium text-bone sm:text-4xl">
