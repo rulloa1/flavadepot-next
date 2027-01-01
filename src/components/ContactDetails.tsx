@@ -7,12 +7,12 @@ export function ContactDetails() {
   return (
     <ul className="space-y-2">
       <li>
-        {phone ? (
+        {phone.trim() ? (
           <a href={`tel:+1${phone.replace(/\D/g, '')}`} className={linkClass}>
             {phone}
           </a>
         ) : (
-          phone
+          <span>{phone}</span>
         )}
       </li>
       <li>
