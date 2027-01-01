@@ -16,7 +16,7 @@ export function ContactDetails() {
         )}
       </li>
       <li>
-        <a href={`mailto:${email}`} className={linkClass}>
+        <a href={`mailto:${encodeURIComponent(email)}`} className={linkClass}>
           {email}
         </a>
       </li>
