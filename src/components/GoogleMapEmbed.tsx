@@ -2,7 +2,7 @@ import { siteConfig } from "@/config/site";
 
 export function GoogleMapEmbed() {
     return (
-        <div className="w-full aspect-video rounded-xl overflow-hidden border border-stone-800 bg-stone-900">
+        <div className="w-full aspect-video rounded-xl overflow-hidden border border-gold/25 bg-night">
             <iframe
                 src={siteConfig.googleMapsEmbed}
                 width="100%"

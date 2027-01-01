@@ -2,7 +2,7 @@ import { siteConfig } from '@/config/site'
 
 export function ContactDetails() {
   const { phone, email, city, state } = siteConfig
-  const linkClass = 'hover:text-white transition-colors underline-offset-4 hover:underline'
+  const linkClass = 'inline-block break-all py-1 underline-offset-4 transition-colors hover:text-gold-light hover:underline'
 
   return (
     <ul className="space-y-2">

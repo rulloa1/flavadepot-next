@@ -1,37 +1,32 @@
 import Link from 'next/link'
+import { Wordmark } from '@/components/Wordmark'
 import { siteConfig } from '@/config/site'
+
+const links = [
+  { href: '/#products', label: 'Products' },
+  { href: '/#about', label: 'About' },
+  { href: '/contact', label: 'Contact' },
+]
 
 export function Header() {
   return (
-    <header className="sticky top-0 z-50 w-full border-b border-stone-800 bg-stone-950/80 backdrop-blur">
-      <div className="container mx-auto px-4 h-16 flex items-center justify-between">
-        <Link
-          href="/"
-          className="font-bold text-xl tracking-tight text-white hover:opacity-80 transition-opacity"
-        >
-          {siteConfig.businessName}
+    <header className="sticky top-0 z-50 w-full border-b border-gold/20 bg-night/85 backdrop-blur-md">
+      <div className="shell flex h-18 items-center justify-between gap-4">
+        <Link href="/" aria-label={`${siteConfig.businessName} home`} className="text-xl sm:text-2xl">
+          <Wordmark />
         </Link>
 
-        <nav className="hidden md:flex items-center gap-6">
-          <Link href="/#services" className="text-sm font-medium text-stone-300 hover:text-white transition-colors">
-            Services
-          </Link>
-          <Link href="/#about" className="text-sm font-medium text-stone-300 hover:text-white transition-colors">
-            About
-          </Link>
-          <Link href="/contact" className="text-sm font-medium text-stone-300 hover:text-white transition-colors">
-            Contact
-          </Link>
+        <nav aria-label="Main" className="flex items-center gap-4 sm:gap-9">
+          {links.map(({ href, label }) => (
+            <Link
+              key={href}
+              href={href}
+              className="py-3 text-sm font-medium text-ash transition-colors hover:text-gold-light sm:text-base"
+            >
+              {label}
+            </Link>
+          ))}
         </nav>
-
-        <div className="flex items-center gap-4">
-          <Link
-            href="/contact"
-            className="hidden sm:inline-flex h-9 items-center justify-center rounded-md px-4 py-2 text-sm font-medium text-stone-950 transition-colors hover:opacity-90 focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-stone-300 bg-[var(--primary-color)]"
-          >
-            Contact us
-          </Link>
-        </div>
       </div>
     </header>
   )

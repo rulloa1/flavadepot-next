@@ -1,35 +1,37 @@
-import Link from "next/link";
-import { siteConfig } from "@/config/site";
+import Link from 'next/link'
+import { Smoke } from '@/components/Smoke'
+import { Wordmark } from '@/components/Wordmark'
+import { siteConfig } from '@/config/site'
 
 export function Hero() {
-    return (
-        <section className="relative overflow-hidden bg-stone-950 py-24 sm:py-32">
-            <div className="absolute inset-0 bg-[radial-gradient(circle_at_top_right,_var(--tw-gradient-stops))] from-stone-800/40 via-stone-950 to-stone-950 -z-10" />
+  return (
+    <section className="relative isolate flex min-h-[calc(100svh-4.5rem)] w-full items-center overflow-hidden">
+      <Smoke />
+      <div className="absolute inset-x-0 bottom-0 h-40 bg-gradient-to-t from-night to-transparent" />
 
-            <div className="container mx-auto px-4 flex flex-col items-center text-center">
-                <h1 className="text-4xl font-extrabold tracking-tight text-white sm:text-6xl max-w-3xl mb-6">
-                    {siteConfig.heroHeadline}
-                </h1>
+      <div className="shell relative py-16 text-center">
+        <h1>
+          <span className="block text-[clamp(3rem,14.5vw,11rem)]">
+            <Wordmark />
+          </span>
+          <span className="mt-6 block text-balance text-2xl font-medium text-bone sm:text-4xl">
+            {siteConfig.heroHeadline}
+          </span>
+        </h1>
 
-                <p className="mt-4 text-lg text-stone-300 max-w-2xl mb-10">
-                    {siteConfig.heroSubheadline}
-                </p>
+        <p className="mx-auto mt-5 max-w-xl text-pretty text-lg leading-relaxed text-ash">
+          {siteConfig.heroSubheadline}
+        </p>
 
-                <div className="flex flex-col sm:flex-row gap-4">
-                    <Link
-                        href="/contact"
-                        className="inline-flex h-12 items-center justify-center rounded-md px-8 text-base font-medium text-stone-950 transition-colors hover:opacity-90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-stone-300 disabled:pointer-events-none disabled:opacity-50 bg-[var(--primary-color)]"
-                    >
-                        Contact Us
-                    </Link>
-                    <Link
-                        href="/#services"
-                        className="inline-flex h-12 items-center justify-center rounded-md border border-stone-700 bg-transparent px-8 text-base font-medium text-white transition-colors hover:bg-stone-800 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-stone-300 disabled:pointer-events-none disabled:opacity-50"
-                    >
-                        Explore Options
-                    </Link>
-                </div>
-            </div>
-        </section>
-    );
+        <div className="mt-10 flex flex-col justify-center gap-4 sm:flex-row">
+          <Link href="/#products" className="btn-gold">
+            See what we carry
+          </Link>
+          <Link href="/contact" className="btn-outline">
+            Contact us
+          </Link>
+        </div>
+      </div>
+    </section>
+  )
 }

@@ -1,9 +1,8 @@
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import { Hero } from "@/components/Hero";
-import { ServicesSection } from "@/components/ServicesSection";
+import { ProductsSection } from "@/components/ProductsSection";
 import { AboutSection } from "@/components/AboutSection";
-import { ReviewsSection } from "@/components/ReviewsSection";
 import { GoogleMapEmbed } from "@/components/GoogleMapEmbed";
 import { CTASection } from "@/components/CTASection";
 import { siteConfig } from "@/config/site";
@@ -16,14 +15,13 @@ export default function Home() {
       <Header />
       <main className="flex-1 w-full flex flex-col items-center">
         <Hero />
-        <ServicesSection />
+        <ProductsSection />
         <AboutSection />
-        <ReviewsSection />
 
         {siteConfig.googleMapsEmbed && (
-          <section className="w-full py-12 bg-stone-950">
-            <div className="container mx-auto px-4">
-              <h2 className="text-3xl font-bold tracking-tight text-white mb-8 text-center">
+          <section className="w-full border-t border-gold/20 py-24">
+            <div className="shell">
+              <h2 className="mb-8 text-3xl font-bold tracking-tight text-bone sm:text-5xl">
                 Find Us
               </h2>
               <GoogleMapEmbed />
