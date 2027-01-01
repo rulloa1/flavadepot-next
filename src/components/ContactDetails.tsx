@@ -7,9 +7,13 @@ export function ContactDetails() {
   return (
     <ul className="space-y-2">
       <li>
-        <a href={`tel:+1${phone.replace(/\D/g, '')}`} className={linkClass}>
-          {phone}
-        </a>
+        {phone ? (
+          <a href={`tel:+1${phone.replace(/\D/g, '')}`} className={linkClass}>
+            {phone}
+          </a>
+        ) : (
+          phone
+        )}
       </li>
       <li>
         <a href={`mailto:${email}`} className={linkClass}>
